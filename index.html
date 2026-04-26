@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axis Module — Technical Apparel</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Barlow Condensed (display) + Barlow (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ================================================
+       ANNOUNCEMENT BAR
+       Reemplaza el texto según temporada/oferta
+  ================================================= -->
+  <div class="announcement-bar">
+    <span>⚙ ENVÍO GRATIS EN PEDIDOS +$1,500 MXN · NUEVA COLECCIÓN SYSTEM DISPONIBLE →</span>
+  </div>
+
+  <!-- ================================================
+       HEADER / NAVEGACIÓN
+       Reemplaza "AXIS MODULE" con tu logo SVG/imagen
+  ================================================= -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+
+      <!-- Logo -->
+      <a href="#" class="logo">
+        <span class="logo__mark">⬡</span>
+        <span class="logo__text">AXIS MODULE</span>
+      </a>
+
+      <!-- Nav principal -->
+      <nav class="nav" id="nav">
+        <a href="#collections" class="nav__link">COLECCIONES</a>
+        <a href="#about" class="nav__link">NOSOTROS</a>
+        <a href="#technical" class="nav__link">TÉCNICO</a>
+        <a href="#contact" class="nav__link">CONTACTO</a>
+      </nav>
+
+      <!-- Acciones -->
+      <div class="header__actions">
+        <a href="#" class="btn btn--ghost btn--sm">INICIAR SESIÓN</a>
+        <a href="#collections" class="btn btn--primary btn--sm">EXPLORAR</a>
+      </div>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- ================================================
+       HERO SECTION
+       Reemplaza el fondo con tu imagen principal:
+       <div class="hero__bg" style="background-image:url('tu-imagen.jpg')">
+  ================================================= -->
+  <section class="hero" id="hero">
+    <div class="hero__grid-overlay" aria-hidden="true"></div>
+    <div class="hero__noise" aria-hidden="true"></div>
+
+    <div class="container hero__inner">
+
+      <!-- Badge de urgencia/disponibilidad -->
+      <div class="badge badge--outline">
+        <span class="badge__dot"></span>
+        STOCK LIMITADO · TEMPORADA SS25
+      </div>
+
+      <!-- Título principal de impacto -->
+      <h1 class="hero__title">
+        <span class="hero__title--line1">ROPA</span>
+        <span class="hero__title--line2">TÉCNICA.</span>
+        <span class="hero__title--line3">RESULTADOS.</span>
+      </h1>
+
+      <!-- Subtítulo -->
+      <p class="hero__sub">
+        Diseñado para el movimiento. Construido para durar.<br />
+        Streetwear y fitness fusionados en un solo sistema.
+      </p>
+
+      <!-- CTAs -->
+      <div class="hero__cta-group">
+        <a href="#collections" class="btn btn--primary btn--lg">
+          VER COLECCIONES →
+        </a>
+        <a href="#about" class="btn btn--ghost btn--lg">
+          CONOCER MÁS
+        </a>
+      </div>
+
+      <!-- Indicadores de stats -->
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num">3</span>
+          <span class="stat__label">LÍNEAS</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat__num">100%</span>
+          <span class="stat__label">TÉCNICO</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat__num">MX</span>
+          <span class="stat__label">ORIGEN</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-hidden="true">
+      <span>SCROLL</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SECCIÓN DE COLECCIONES
+       Reemplaza src="..." con tus imágenes reales
+  ================================================= -->
+  <section class="collections" id="collections">
+    <div class="container">
+
+      <!-- Encabezado de sección -->
+      <div class="section-header">
+        <span class="section-tag">// 01 — COLECCIONES</span>
+        <h2 class="section-title">SISTEMA DE<br />PRODUCTO</h2>
+        <p class="section-desc">
+          Tres líneas diseñadas para complementarse. Úsalas solas o como sistema completo.
+        </p>
+      </div>
+
+      <!-- Grid de 3 colecciones -->
+      <div class="collections__grid">
+
+        <!-- Tarjeta 1: Essential -->
+        <article class="collection-card" data-index="01">
+          <div class="collection-card__media">
+            <!-- Reemplaza con tu imagen: <img src="essential.jpg" alt="Essential"> -->
+            <div class="collection-card__img-placeholder">
+              <span class="placeholder-label">ESSENTIAL</span>
+            </div>
+            <div class="collection-card__overlay"></div>
+          </div>
+          <div class="collection-card__body">
+            <div class="collection-card__meta">
+              <span class="collection-card__index">01</span>
+              <span class="collection-card__tag">FUNDAMENTOS</span>
+            </div>
+            <h3 class="collection-card__title">ESSENTIAL</h3>
+            <p class="collection-card__desc">
+              Las bases del sistema. Piezas versátiles de alta calidad para el día a día.
+            </p>
+            <a href="#" class="collection-card__link">
+              VER COLECCIÓN <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2: Technical (destacada) -->
+        <article class="collection-card collection-card--featured" data-index="02">
+          <div class="collection-card__badge">FAVORITO</div>
+          <div class="collection-card__media">
+            <!-- Reemplaza con tu imagen: <img src="technical.jpg" alt="Technical"> -->
+            <div class="collection-card__img-placeholder">
+              <span class="placeholder-label">TECHNICAL</span>
+            </div>
+            <div class="collection-card__overlay"></div>
+          </div>
+          <div class="collection-card__body">
+            <div class="collection-card__meta">
+              <span class="collection-card__index">02</span>
+              <span class="collection-card__tag">RENDIMIENTO</span>
+            </div>
+            <h3 class="collection-card__title">TECHNICAL</h3>
+            <p class="collection-card__desc">
+              Ingeniería aplicada al movimiento. Telas funcionales para entrenamiento de alto nivel.
+            </p>
+            <a href="#" class="collection-card__link">
+              VER COLECCIÓN <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3: System -->
+        <article class="collection-card" data-index="03">
+          <div class="collection-card__media">
+            <!-- Reemplaza con tu imagen: <img src="system.jpg" alt="System"> -->
+            <div class="collection-card__img-placeholder">
+              <span class="placeholder-label">SYSTEM</span>
+            </div>
+            <div class="collection-card__overlay"></div>
+          </div>
+          <div class="collection-card__body">
+            <div class="collection-card__meta">
+              <span class="collection-card__index">03</span>
+              <span class="collection-card__tag">INTEGRACIÓN TOTAL</span>
+            </div>
+            <h3 class="collection-card__title">SYSTEM</h3>
+            <p class="collection-card__desc">
+              El ecosistema completo. Looks coordinados de calle al gym sin sacrificar estética.
+            </p>
+            <a href="#" class="collection-card__link">
+              VER COLECCIÓN <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+      </div><!-- /.collections__grid -->
+
+    </div>
+  </section>
+
+  <!-- ================================================
+       SECCIÓN ABOUT / PROPUESTA DE VALOR
+  ================================================= -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+
+      <div class="about__content">
+        <span class="section-tag">// 02 — FILOSOFÍA</span>
+        <h2 class="section-title">DISEÑADO PARA<br />EL MOVIMIENTO.</h2>
+        <p class="about__text">
+          Axis Module nace de la intersección entre la cultura urbana y el rendimiento atlético.
+          Cada pieza es el resultado de un proceso técnico riguroso: materiales seleccionados,
+          cortes funcionales y una estética que no cede ante nada.
+        </p>
+        <ul class="about__features">
+          <li class="feature-item">
+            <span class="feature-item__icon">◈</span>
+            <div>
+              <strong>MATERIALES TÉCNICOS</strong>
+              <p>Telas de alto rendimiento con gestión de humedad y durabilidad extrema.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-item__icon">◈</span>
+            <div>
+              <strong>CORTE FUNCIONAL</strong>
+              <p>Patrones diseñados para máxima movilidad sin perder la silueta.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-item__icon">◈</span>
+            <div>
+              <strong>ESTÉTICA INDUSTRIAL</strong>
+              <p>Visual austero, líneas limpias. Sin logos innecesarios. Solo el diseño habla.</p>
+            </div>
+          </li>
+        </ul>
+        <a href="#collections" class="btn btn--primary">VER PRODUCTOS →</a>
+      </div>
+
+      <div class="about__visual">
+        <!-- Reemplaza con tu imagen: <img src="about.jpg" alt="Axis Module"> -->
+        <div class="about__img-placeholder">
+          <div class="about__img-inner">
+            <span>AXIS</span>
+            <span>MODULE</span>
+          </div>
+        </div>
+        <div class="about__tag-chip">SS25 · MX</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================================================
+       SECCIÓN TÉCNICA / ESPECIFICACIONES
+  ================================================= -->
+  <section class="technical" id="technical">
+    <div class="container">
+      <div class="section-header section-header--centered">
+        <span class="section-tag">// 03 — ESPECIFICACIONES</span>
+        <h2 class="section-title">CONSTRUIDO<br />DIFERENTE.</h2>
+      </div>
+
+      <div class="specs-grid">
+        <div class="spec-card">
+          <div class="spec-card__num">01</div>
+          <h4 class="spec-card__title">STRETCH 4-WAY</h4>
+          <p class="spec-card__desc">Movimiento en todas las direcciones sin restricción.</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card__num">02</div>
+          <h4 class="spec-card__title">DRY-TECH FABRIC</h4>
+          <p class="spec-card__desc">Absorbe y evacua el sudor para mantenerte seco.</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card__num">03</div>
+          <h4 class="spec-card__title">COUTURE STITCHING</h4>
+          <p class="spec-card__desc">Costuras planas que evitan rozaduras en movimiento intenso.</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card__num">04</div>
+          <h4 class="spec-card__title">ANTIMICROBIAL</h4>
+          <p class="spec-card__desc">Tratamiento que inhibe bacterias y retiene la frescura.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================================================
+       FOOTER
+       Actualiza los links de redes sociales
+  ================================================= -->
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <a href="#" class="logo">
+          <span class="logo__mark">⬡</span>
+          <span class="logo__text">AXIS MODULE</span>
+        </a>
+        <p class="footer__tagline">Technical Apparel · Streetwear · Fitness</p>
+      </div>
+
+      <nav class="footer__nav">
+        <a href="#collections">Colecciones</a>
+        <a href="#about">Nosotros</a>
+        <a href="#technical">Técnico</a>
+        <a href="#">Blog</a>
+        <a href="#">Guías</a>
+      </nav>
+
+      <div class="footer__social">
+        <!-- Reemplaza href="#" con tus URLs reales -->
+        <a href="#" class="social-link" aria-label="Instagram">IG</a>
+        <a href="#" class="social-link" aria-label="TikTok">TK</a>
+        <a href="#" class="social-link" aria-label="Twitter/X">X</a>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© 2025 Axis Module. Todos los derechos reservados.</span>
+        <span>Hecho en México · MX</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================
+       JAVASCRIPT: Hamburger menu + scroll header
+  ================================================= -->
+  <script>
+    // Toggle menú móvil
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+    hamburger.addEventListener('click', () => {
+      nav.classList.toggle('nav--open');
+      hamburger.classList.toggle('hamburger--active');
+    });
+
+    // Header scroll effect
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('header--scrolled', window.scrollY > 40);
+    });
+
+    // Animación de aparición al hacer scroll (Intersection Observer)
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.collection-card, .spec-card, .feature-item, .about__content, .about__visual')
+      .forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
